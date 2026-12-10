@@ -11,6 +11,32 @@
 # 3) 两道 URL 变体门（/dir 与 /dir/index.html）都由下方生成块给出，勿手改：
 #    手写会漏 —— 11-08 就漏了 /etsy-fee-history 和 /sitemap 两条，仍在返回 307。
 
+# 4) 2026-12-10 consolidation: 21 URLs -> 8. Country/fee guides merged into
+#    /etsy-fees-by-country/ anchors; fee-type pages merged into homepage anchors.
+#    These MUST stay above the generated variant blocks (first match wins).
+/etsy-fees-uk /etsy-fees-by-country/#regulatory-fee 301
+/etsy-fees-uk/ /etsy-fees-by-country/#regulatory-fee 301
+/etsy-fees-eu /etsy-fees-by-country/#all-markets 301
+/etsy-fees-eu/ /etsy-fees-by-country/#all-markets 301
+/etsy-fees-canada /etsy-fees-by-country/#canada 301
+/etsy-fees-canada/ /etsy-fees-by-country/#canada 301
+/etsy-fees-australia /etsy-fees-by-country/#australia 301
+/etsy-fees-australia/ /etsy-fees-by-country/#australia 301
+/etsy-fees-germany /etsy-fees-by-country/#germany 301
+/etsy-fees-germany/ /etsy-fees-by-country/#germany 301
+/etsy-vat-on-fees /etsy-fees-by-country/#vat-id 301
+/etsy-vat-on-fees/ /etsy-fees-by-country/#vat-id 301
+/etsy-regulatory-operating-fee /etsy-fees-by-country/#regulatory-fee 301
+/etsy-regulatory-operating-fee/ /etsy-fees-by-country/#regulatory-fee 301
+/listing-fee /#listing-fee 301
+/listing-fee/ /#listing-fee 301
+/etsy-tax /#etsy-tax 301
+/etsy-tax/ /#etsy-tax 301
+/etsy-refund-fee /#refund-fee 301
+/etsy-refund-fee/ /#refund-fee 301
+/offsite-ads /#offsite-ads 301
+/offsite-ads/ /#offsite-ads 301
+
 # ---- /dir -> /dir/ (generated, do not hand-edit) ----
 # 平台默认 307（临时），会把这个变体长期留在抓取队列里，
 # 这就是 GSC「网页会自动重定向」的来源。不能用 /*（会匹配带斜杠请求 -> 死循环）。
@@ -18,21 +44,8 @@
 /contact /contact/ 301
 /etsy-fee-calculator /etsy-fee-calculator/ 301
 /etsy-fee-history /etsy-fee-history/ 301
-/etsy-fees-australia /etsy-fees-australia/ 301
 /etsy-fees-by-country /etsy-fees-by-country/ 301
-/etsy-fees-canada /etsy-fees-canada/ 301
-/etsy-fees-eu /etsy-fees-eu/ 301
-/etsy-fees-germany /etsy-fees-germany/ 301
-/etsy-fees-uk /etsy-fees-uk/ 301
 /etsy-profit-calculator /etsy-profit-calculator/ 301
-/etsy-refund-fee /etsy-refund-fee/ 301
-/etsy-regulatory-operating-fee /etsy-regulatory-operating-fee/ 301
-/etsy-shipping-calculator /etsy-shipping-calculator/ 301
-/etsy-tax /etsy-tax/ 301
-/etsy-vat-on-fees /etsy-vat-on-fees/ 301
-/how-to-price /how-to-price/ 301
-/listing-fee /listing-fee/ 301
-/offsite-ads /offsite-ads/ 301
 /privacy /privacy/ 301
 /sitemap /sitemap/ 301
 # ---- end generated block ----
@@ -45,21 +58,8 @@
 /contact/index.html /contact/ 301
 /etsy-fee-calculator/index.html /etsy-fee-calculator/ 301
 /etsy-fee-history/index.html /etsy-fee-history/ 301
-/etsy-fees-australia/index.html /etsy-fees-australia/ 301
 /etsy-fees-by-country/index.html /etsy-fees-by-country/ 301
-/etsy-fees-canada/index.html /etsy-fees-canada/ 301
-/etsy-fees-eu/index.html /etsy-fees-eu/ 301
-/etsy-fees-germany/index.html /etsy-fees-germany/ 301
-/etsy-fees-uk/index.html /etsy-fees-uk/ 301
 /etsy-profit-calculator/index.html /etsy-profit-calculator/ 301
-/etsy-refund-fee/index.html /etsy-refund-fee/ 301
-/etsy-regulatory-operating-fee/index.html /etsy-regulatory-operating-fee/ 301
-/etsy-shipping-calculator/index.html /etsy-shipping-calculator/ 301
-/etsy-tax/index.html /etsy-tax/ 301
-/etsy-vat-on-fees/index.html /etsy-vat-on-fees/ 301
-/how-to-price/index.html /how-to-price/ 301
-/listing-fee/index.html /listing-fee/ 301
-/offsite-ads/index.html /offsite-ads/ 301
 /privacy/index.html /privacy/ 301
 /sitemap/index.html /sitemap/ 301
 # ---- end generated block ----

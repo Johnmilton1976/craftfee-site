@@ -9,75 +9,23 @@
  },
  "public/etsy-fee-calculator/index.html": {
   "d": "2026-12-07",
-  "h": "51d2490a95cdf197aeb0c42f030e9f2ee8dca815"
+  "h": "d5220de521809fe64d69cef9c2bcb0818425f19a"
  },
  "public/etsy-fee-history/index.html": {
   "d": "2026-12-05",
-  "h": "1d232843bef5b35027081a89cc25c6217111b73e"
- },
- "public/etsy-fees-australia/index.html": {
-  "d": "2026-11-25",
-  "h": "dee7da2d66fdcee901e5101a86deb719acc10d6b"
+  "h": "087ca2dbb849fae876ef47803cd51a815a5df1ee"
  },
  "public/etsy-fees-by-country/index.html": {
   "d": "2026-12-08",
-  "h": "68a9259354a161bd9c26b3da8a66f79657c2dfa4"
- },
- "public/etsy-fees-canada/index.html": {
-  "d": "2026-11-25",
-  "h": "0775f48fcc1a86ee2394a308fb1bc88154376237"
- },
- "public/etsy-fees-eu/index.html": {
-  "d": "2026-11-25",
-  "h": "a7079f72e77bc26ab47b88a1410ab9385c718a6d"
- },
- "public/etsy-fees-germany/index.html": {
-  "d": "2026-11-25",
-  "h": "c5766c17268d1696f885e68d461de1c6ce9ccf0c"
- },
- "public/etsy-fees-uk/index.html": {
-  "d": "2026-12-05",
-  "h": "2ed240be6014dd7655f5aeb21bbc143c2af36309"
+  "h": "0952b43f2c9ef5697fcecb6729ffb765a7dde6f2"
  },
  "public/etsy-profit-calculator/index.html": {
   "d": "2026-12-04",
-  "h": "98f0224e352d32fd8b61a30d1ee38ac35a662607"
- },
- "public/etsy-refund-fee/index.html": {
-  "d": "2026-11-08",
-  "h": "3335dcfe74ec635d0d0ca0ba7e4f31329b3cd5fc"
- },
- "public/etsy-regulatory-operating-fee/index.html": {
-  "d": "2026-11-28",
-  "h": "3c0326426674716e904620e138f5614ad62c1f86"
- },
- "public/etsy-shipping-calculator/index.html": {
-  "d": "2026-11-08",
-  "h": "9ebfae00959a508e84f1cdf70bd3185eea1be6d3"
- },
- "public/etsy-tax/index.html": {
-  "d": "2026-11-08",
-  "h": "9e5c413e7ebe9165aa7b42fd3b63d8a4386bfdee"
- },
- "public/etsy-vat-on-fees/index.html": {
-  "d": "2026-11-08",
-  "h": "9df9de5eb91e8a0a0d5349c1b56f45e02e0dd49e"
- },
- "public/how-to-price/index.html": {
-  "d": "2026-11-12",
-  "h": "43277922c96edd13d587792dd8cf1a40226e3de2"
+  "h": "49d69383f89b7ef3055d9a36cbdec00afddb15ab"
  },
  "public/index.html": {
-  "d": "2026-12-07",
-  "h": "44c52dcb508a8c092affada3a9d685d5524e8c87"
- },
- "public/listing-fee/index.html": {
-  "d": "2026-11-07",
-  "h": "d08658caca802e43b9f0e565cf7f95f22a8b7f13"
- },
- "public/offsite-ads/index.html": {
-  "d": "2026-11-25",
-  "h": "5f12a8dbc68ad8b264f601a4956b1cdb56bb5fdf"
+  "d": "2026-12-08",
+  "h": "91ea15537112d758afbcda472edaa879c5479621"
  },
  "public/privacy/index.html": {
   "d": "2026-11-08",
