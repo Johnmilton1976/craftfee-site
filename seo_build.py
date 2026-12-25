@@ -118,20 +118,20 @@ def build_sitemap_html(pages):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>All Etsy seller fee guides &amp; calculator — sitemap</title>
-<meta name="description" content="Every page on this site in one place: the Etsy fee calculator, the country guides for the UK, EU, Canada and Australia, and the fee and pricing guides.">
+<meta name="description" content="Every page on this site in one place: the Etsy fee calculator, the by-country fee guide, profit calculator and fee history.">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://craftfee.com/sitemap/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CraftFee">
 <meta property="og:title" content="All Etsy seller fee guides &amp; calculator — sitemap">
-<meta property="og:description" content="Every page on this site in one place: the Etsy fee calculator and all the plain-English fee and pricing guides that go with it.">
+<meta property="og:description" content="Every page on this site in one place: the Etsy fee calculator, by-country rates, profit calculator and fee history.">
 <meta property="og:url" content="https://craftfee.com/sitemap/">
 <meta property="og:image" content="https://craftfee.com/assets/og-image-craftfee.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="All Etsy seller fee guides &amp; calculator — sitemap">
-<meta name="twitter:description" content="Every page on this site in one place: the Etsy fee calculator and all the plain-English fee and pricing guides that go with it.">
+<meta name="twitter:description" content="Every page on this site in one place: the Etsy fee calculator, by-country rates, profit calculator and fee history.">
 <meta name="twitter:image" content="https://craftfee.com/assets/og-image-craftfee.png">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="stylesheet" href="/assets/style.css?v=7">
@@ -146,16 +146,16 @@ def build_sitemap_html(pages):
   <div class="wrap">
     <a class="brand" href="/">Craft<i>Fee</i></a>
     <nav class="nav">
-      <a href="/etsy-fee-calculator/">Fee Calculator</a>
-      <a href="/etsy-fees-uk/">UK &amp; VAT</a>
-      <a href="/etsy-fees-eu/">EU &amp; VAT</a>
+      <a href="/etsy-fee-calculator/">Etsy Fee Calculator</a>
+      <a href="/etsy-fees-by-country/#regulatory-fee">UK &amp; VAT</a>
+      <a href="/etsy-fees-by-country/#all-markets">EU &amp; VAT</a>
       <a href="/etsy-fees-by-country/">By Country</a>
-      <a href="/etsy-shipping-calculator/">Shipping</a>
+      <a href="/">Shipping</a>
       <a href="/etsy-profit-calculator/">Profit</a>
-      <a href="/etsy-tax/">Etsy Tax</a>
-      <a href="/offsite-ads/">Offsite Ads</a>
-      <a href="/listing-fee/">Listing Fees</a>
-      <a href="/how-to-price/">Pricing Guide</a>
+      <a href="/#etsy-tax">Etsy Tax</a>
+      <a href="/#offsite-ads">Offsite Ads</a>
+      <a href="/#listing-fee">Listing Fees</a>
+      <a href="/">Pricing Guide</a>
     </nav>
   </div>
 </header>
@@ -173,20 +173,20 @@ def build_sitemap_html(pages):
   <div class="wrap">
     <div class="fb">
       <a href="/">Home</a>
-      <a href="/etsy-fee-calculator/">Fee Calculator</a>
-      <a href="/etsy-fees-uk/">UK &amp; VAT</a>
-      <a href="/etsy-fees-eu/">EU &amp; VAT</a>
+      <a href="/etsy-fee-calculator/">Etsy Fee Calculator</a>
+      <a href="/etsy-fees-by-country/#regulatory-fee">UK &amp; VAT</a>
+      <a href="/etsy-fees-by-country/#all-markets">EU &amp; VAT</a>
       <a href="/etsy-fees-by-country/">By Country</a>
-      <a href="/etsy-shipping-calculator/">Shipping</a>
+      <a href="/">Shipping</a>
       <a href="/etsy-profit-calculator/">Profit Calculator</a>
       <a href="/etsy-fee-history/">Fee History</a>
-      <a href="/offsite-ads/">Offsite Ads</a>
-      <a href="/listing-fee/">Listing Fees</a>
-      <a href="/etsy-regulatory-operating-fee/">Regulatory Fee</a>
-      <a href="/etsy-refund-fee/">Refund Fees</a>
-      <a href="/etsy-vat-on-fees/">VAT on Fees</a>
-      <a href="/etsy-tax/">Etsy Tax</a>
-      <a href="/how-to-price/">Pricing Guide</a>
+      <a href="/#offsite-ads">Offsite Ads</a>
+      <a href="/#listing-fee">Listing Fees</a>
+      <a href="/etsy-fees-by-country/#regulatory-fee">Regulatory Fee</a>
+      <a href="/#refund-fee">Refund Fees</a>
+      <a href="/etsy-fees-by-country/#vat-id">VAT on Fees</a>
+      <a href="/#etsy-tax">Etsy Tax</a>
+      <a href="/">Pricing Guide</a>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
       <a href="/privacy/">Privacy</a>
